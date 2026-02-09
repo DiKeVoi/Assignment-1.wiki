@@ -103,7 +103,7 @@ The features selected for the first release of **Đi Ké Với!** were prioritiz
 
 ### 4.5.1 Ride Request & Ride Offer
 
-This feature is categorized as **high impact and medium effort**. It is essential because it allows users to explicitly express transportation demand and availability, forming the foundation of the platform. Without the ability to create ride requests and offers, no interaction between users is possible. The required development effort remains manageable, making it suitable for inclusion in the first release.
+This feature is categorized as **high impact and high effort**. It is essential because it allows users to explicitly express transportation demand and availability, forming the foundation of the platform. Without the ability to create ride requests and offers, no interaction between users is possible. The required development effort remains manageable, making it suitable for inclusion in the first release.
 
 ---
 
