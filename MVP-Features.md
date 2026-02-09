@@ -2,7 +2,7 @@
 
 ## 4.1 Purpose of the MVP
 
-The Minimum Viable Product (MVP) of **Đi Ké Với!** aims to validate the feasibility and usefulness of a peer-to-peer, student-only ride-sharing solution within the VNU-HCM campus area. The primary goal of the MVP is to enable students to efficiently find, coordinate, and confirm shared rides for short and routine commutes, while minimizing development complexity.
+The Minimum Viable Product (MVP) of Đi Ké Với! aims to validate the feasibility and usefulness of a peer-to-peer, student-only ride-sharing solution within the VNU-HCM campus area. The primary goal of the MVP is to enable students to efficiently find, coordinate, and confirm shared rides for short and routine commutes, while minimizing development complexity.
 
 Rather than providing a fully featured transportation platform, the MVP focuses on delivering a complete and usable ride-sharing flow that addresses the core pain points of overcrowded public transportation and high daily commuting costs for students.
 
@@ -94,46 +94,44 @@ These features are considered enabling components rather than value-differentiat
 
 ## 4.5 Impact–Effort Matrix
 
-**Impact–Effort Matrix reference:**  
-[View Impact–Effort Matrix on Figma](https://www.figma.com/board/ADnxDe4VYV52vRKS6o3fVT/Impact-Effort-Matrix---Mobile-App-Development)
-
-The features selected for the first release of **Đi Ké Với!** were prioritized using an Impact–Effort Matrix to ensure that the MVP delivers maximum user value while remaining feasible within limited development time. Features positioned in the high-impact quadrant were prioritized because they directly enable the core ride-sharing experience and address the primary pain points of student commuting.
+![Impact-Effort Matrix](./Impact%20Effort%20Matrix%20-%20Mobile%20App%20Development.png)
+The features selected for the first release of Đi Ké Với! were prioritized using an Impact–Effort Matrix to ensure that the MVP delivers maximum user value while remaining feasible within limited development time. Features positioned in the high-impact quadrant were prioritized because they directly enable the core ride-sharing experience and address the primary pain points of student commuting.
 
 ---
 
 ### 4.5.1 Ride Request & Ride Offer
 
-This feature is categorized as **high impact and high effort**. It is essential because it allows users to explicitly express transportation demand and availability, forming the foundation of the platform. Without the ability to create ride requests and offers, no interaction between users is possible. The required development effort remains manageable, making it suitable for inclusion in the first release.
+This feature is categorized as high impact and high effort. It is essential because it allows users to explicitly express transportation demand and availability, forming the foundation of the platform. Without the ability to create ride requests and offers, no interaction between users is possible. The required development effort remains manageable, making it suitable for inclusion in the first release.
 
 ---
 
 ### 4.5.2 Route & Time Matching
 
-Route and time matching is classified as **high impact and high effort**, but it remains critical for the MVP. This feature transforms raw ride requests and offers into meaningful connections by reducing manual searching and coordination effort. Without matching functionality, the platform would function merely as a notice board rather than a practical mobility solution.
+Route and time matching is classified as high impact and high effort, but it remains critical for the MVP. This feature transforms raw ride requests and offers into meaningful connections by reducing manual searching and coordination effort. Without matching functionality, the platform would function merely as a notice board rather than a practical mobility solution.
 
 ---
 
 ### 4.5.3 In-App Communication
 
-In-app communication falls into the **high impact and low effort** category. It enables users to coordinate pickup locations, departure times, and cost sharing, which are necessary steps to convert a suggested match into a real-world ride. Due to its strong value-to-effort ratio, this feature is critical for the MVP.
+In-app communication falls into the high impact and low effort category. It enables users to coordinate pickup locations, departure times, and cost sharing, which are necessary steps to convert a suggested match into a real-world ride. Due to its strong value-to-effort ratio, this feature is critical for the MVP.
 
 ---
 
 ### 4.5.4 Basic User Profiles & Student Verification
 
-This feature is considered **high impact and low effort**. While it does not directly enable ride sharing, it plays a crucial supporting role by establishing trust and safety within a peer-to-peer environment. Restricting access to verified students and displaying basic profile information increases user confidence, particularly for first-time users.
+This feature is considered high impact and low effort. While it does not directly enable ride sharing, it plays a crucial supporting role by establishing trust and safety within a peer-to-peer environment. Restricting access to verified students and displaying basic profile information increases user confidence, particularly for first-time users.
 
 ---
 
 ### 4.5.5 Ride Confirmation
 
-Ride confirmation is categorized as **high impact and low effort**. It provides a clear conclusion to the ride-sharing flow by allowing both parties to mutually agree on the ride arrangement. This prevents duplicate matches and confusion, improving coordination and overall user experience.
+Ride confirmation is categorized as high impact and low effort. It provides a clear conclusion to the ride-sharing flow by allowing both parties to mutually agree on the ride arrangement. This prevents duplicate matches and confusion, improving coordination and overall user experience.
 
 ---
 
 ### 4.5.6 Excluded Features (Post-MVP)
 
-Features such as in-app payments, ratings and reviews, and live GPS tracking were assessed as **high effort relative to their immediate impact** on MVP validation. While valuable in later stages, these features are not essential for validating the core ride-sharing concept and were therefore deferred to future iterations.
+Features such as in-app payments, ratings and reviews, and live GPS tracking were assessed as high effort relative to their immediate impact on MVP validation. While valuable in later stages, these features are not essential for validating the core ride-sharing concept and were therefore deferred to future iterations.
 
 ---
 
